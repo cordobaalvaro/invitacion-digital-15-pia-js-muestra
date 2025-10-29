@@ -12,7 +12,7 @@ import { Gift, Copy, Check } from "lucide-react";
 import { useState } from "react";
 export function GiftSection() {
     const [copied, setCopied] = useState(false);
-    const cbu = "piaferr01";
+    const cbu = "alias";
     const copyToClipboard = () => __awaiter(this, void 0, void 0, function* () {
         try {
             if (typeof navigator !== "undefined" && navigator.clipboard && window.isSecureContext !== false) {
@@ -70,7 +70,7 @@ export function GiftSection() {
 
           <div className="space-y-3 relative z-10">
             <div className="font-serif text-3xl md:text-4xl text-[#1e3a5f] dark:text-[#e6edf3] font-bold">{cbu}</div>
-            <p className="text-[#0055A4] dark:text-[#9ecbff] text-sm md:text-base">(a nombre de Fernández Pia Anahí)</p>
+            <p className="text-[#0055A4] dark:text-[#9ecbff] text-sm md:text-base">(a nombre de "nombre")</p>
 
             <button onClick={copyToClipboard} className="mt-4 inline-flex items-center gap-2 px-6 py-3 bg-[#1e3a5f] dark:bg-[#0b2a55] text-white rounded-full transition-all hover:-translate-y-1 hover:shadow-lg hover:scale-105" title="Copiar alias" aria-live="polite">
               {copied ? (<>

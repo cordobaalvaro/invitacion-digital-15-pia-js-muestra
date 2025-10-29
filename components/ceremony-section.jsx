@@ -20,9 +20,9 @@ export function CeremonySection() {
               <span className="text-foreground">20:00 hs</span>
             </div>
             <h3 className="font-serif text-2xl md:text-3xl text-foreground font-semibold">
-              Iglesia Virgen de la Merced
+              Pon aqui el nombre de tu iglesia
             </h3>
-            <p className="text-muted-foreground text-base md:text-lg">(24 de Septiembre esq. Virgen de la Merced)</p>
+            <p className="text-muted-foreground text-base md:text-lg">(Pon aqui tu direccion)</p>
           </div>
         </div>
       </div>

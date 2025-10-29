@@ -1,3 +1,5 @@
+Este repositorio es una copia/muestra del proyecto original. No contiene datos sensibles ni archivos privados.
+
 # 💝 Invitación Digital de 15 Años
 
 Una elegante invitación digital moderna para celebrar los 15 años, construida con Next.js 15, React y Supabase (stack en JavaScript/JSX).
